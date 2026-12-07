@@ -9,7 +9,7 @@
 try{if(/xml/i.test(document.contentType||"")){document.createElement=function(t){return document.createElementNS("http://www.w3.org/1999/xhtml",t);};}}catch(e){}
 //]]></script>
     <meta  name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <link  rel="prefetch" href="stuff/loz2PSkv/jCC9IUDB.wasm" as="fetch" type="application/wasm" crossorigin="anonymous"/>
+    <link  rel="prefetch" href="assets2026/jCC9IUDB.wasm" as="fetch" type="application/wasm" crossorigin="anonymous"/>
     <link  rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"/>
     <link  rel="preload" href="css/styles.css?v=12" as="style"/>
     <style>/*<![CDATA[*/
@@ -363,9 +363,9 @@ try{if(/xml/i.test(document.contentType||"")){document.createElement=function(t)
 <div class="use-count" id="use-count"><span id="use-count-n">0</span> online</div>
 </template>
 
-<script src="stuff/loz2PSkv/3euG74Zc.js"></script>
-<script src="stuff/loz2PSkv/xNHsqV3x.js"></script>
-<script src="stuff/loz2PSkv/C22VhTU9.js"></script>
+<script src="assets2026/3euG74Zc.js"></script>
+<script src="assets2026/xNHsqV3x.js"></script>
+<script src="assets2026/C22VhTU9.js"></script>
 <script src="blox/webblox-launch.js"></script>
 <script src="js/ZNuSyiF.js?v=055848f6"></script>
 <script src="assets/index-nDtXnT.js"></script>
@@ -623,7 +623,7 @@ try{if(/xml/i.test(document.contentType||"")){document.createElement=function(t)
     if (n === "bnleahb") {
       i = new window.libbyTransport.libbyClient({ ww: t });
     } else {
-      i = new (await import(zkBASE + "stuff/loz2PSkv/Oab32X7.js")).Ep082Transport({ w: t });
+      i = new (await import(zkBASE + "assets2026/Oab32X7.js")).Ep082Transport({ w: t });
     }
     await i.init();
     return i;
@@ -661,18 +661,18 @@ try{if(/xml/i.test(document.contentType||"")){document.createElement=function(t)
   }
   var _zkv1c = null, _zkv1t = null;
   async function makeV1(t) {
-    await zkLoadScript(zkBASE + "stuff/loz2PSkv/Rt4nJ8vL.js");
-    await zkLoadScript(zkBASE + "stuff/loz2PSkv/Kp7mWx2Q.js");
+    await zkLoadScript(zkBASE + "assets2026/Rt4nJ8vL.js");
+    await zkLoadScript(zkBASE + "assets2026/Kp7mWx2Q.js");
     await zkEnsureIDB();
     if (!_zkv1c) {
       var LC = __60745LoadController();
-      _zkv1c = new LC.__60745Controller({ prefix: zkBASE + "zv1/", files: { wasm: zkBASE + "stuff/loz2PSkv/Nv2kT7rB.wasm", all: zkBASE + "stuff/loz2PSkv/Kp7mWx2Q.js", sync: zkBASE + "stuff/loz2PSkv/Lh8gP4sW.js" }, codec: ZKCODEC });
+      _zkv1c = new LC.__60745Controller({ prefix: zkBASE + "zv1/", files: { wasm: zkBASE + "assets2026/Nv2kT7rB.wasm", all: zkBASE + "assets2026/Kp7mWx2Q.js", sync: zkBASE + "assets2026/Lh8gP4sW.js" }, codec: ZKCODEC });
       await _zkv1c.init();
     }
     await navigator.serviceWorker.ready;
     if (!_zkv1t) {
-      var conn = new window.__83677.__83677Connection(zkBASE + "stuff/loz2PSkv/Zc9bH3yD.js");
-      _zkv1t = conn.__050862(location.origin + zkBASE + "stuff/loz2PSkv/Qw5dF6xM.mjs", [{ wisp: t }]);
+      var conn = new window.__83677.__83677Connection(zkBASE + "assets2026/Zc9bH3yD.js");
+      _zkv1t = conn.__050862(location.origin + zkBASE + "assets2026/Qw5dF6xM.mjs", [{ wisp: t }]);
     }
     await _zkv1t;
     return _zkv1c;
@@ -687,14 +687,14 @@ try{if(/xml/i.test(document.contentType||"")){document.createElement=function(t)
       var e = await Ie(t);
       var n = await navigator.serviceWorker.ready;
       var i = n.active;
-      var l = new window.$K5qkWTpAController.Controller({
+      var l = new window.$__476557Controller.Controller({
         serviceworker: i,
         transport: e,
         config: {
           prefix: zkBASE + "TxRQenir/",
-          K5qkWTpAPath: zkBASE + "stuff/loz2PSkv/3euG74Zc.js",
-          injectPath: zkBASE + "stuff/loz2PSkv/tgD2nbJS.js",
-          wasmPath: zkBASE + "stuff/loz2PSkv/jCC9IUDB.wasm",
+          __476557Path: zkBASE + "assets2026/3euG74Zc.js",
+          injectPath: zkBASE + "assets2026/tgD2nbJS.js",
+          wasmPath: zkBASE + "assets2026/jCC9IUDB.wasm",
           codec: {
             encode: function (s) { if (!s) return s; var b = new TextEncoder().encode(s), k = [122, 107, 51, 57, 49, 51, 120, 111, 114], o = ""; for (var i = 0; i < b.length; i++) { var v = b[i] ^ k[i % k.length]; o += (v >> 4).toString(16) + (v & 15).toString(16); } return o; },
             decode: function (s) { if (!s) return s; var k = [122, 107, 51, 57, 49, 51, 120, 111, 114], n = s.length >> 1, b = new Uint8Array(n); for (var i = 0; i < n; i++) { b[i] = parseInt(s.substr(i * 2, 2), 16) ^ k[i % k.length]; } return new TextDecoder().decode(b); }
@@ -727,7 +727,7 @@ try{if(/xml/i.test(document.contentType||"")){document.createElement=function(t)
   document.addEventListener("visibilitychange", function() { if (!document.hidden) Ne(); });
   var F = null;
   function Se() {
-    var t = window.$K5qkWTpAUtils;
+    var t = window.$__476557Utils;
     if (!t || !t.ManagedPlugin) return null;
     if (!F) {
       F = class extends t.ManagedPlugin {
@@ -763,7 +763,7 @@ try{if(/xml/i.test(document.contentType||"")){document.createElement=function(t)
     }
   }
   function qe(t) {
-    var e = window.$K5qkWTpAUtils;
+    var e = window.$__476557Utils;
     if (!e) return [];
     var n = [];
     try {
